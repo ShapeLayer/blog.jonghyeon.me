@@ -17,7 +17,7 @@ category: [system]
 
 SSH 클라이언트는 윈도우 추가 기능으로 포함되어있고, 대개 기본적으로 활성화되어있다. 아래의 명령으로 활성 상태인지 확인할 수 있다:
 
-```ps1
+```powershell
 Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH.Client*'
 ```
 
@@ -28,7 +28,7 @@ State : Installed
 
 만약 설치되어있지 않다면, 윈도우 설정의 '선택적 기능' 항목에서 OpenSSH 클라이언트를 활성화하거나 관리자 권한으로 파워쉘에서 다음의 명령어를 실행한다.   
 
-```ps1
+```powershell
 Add-WindowsCapability -Online -Name OpenSSH.Client
 ```
 
@@ -64,12 +64,12 @@ The key's randomart image is:
 
 이렇게 생성한 키를 SSH 클라이언트에 추가하고 확인한다.
 
-```ps1
+```powershell
 ssh-add $env:USERPROFILE\.ssh\keys\gitsign
 # ssh-add (private key 경로)
 ```
 
-```ps1
+```powershell
 ssh-add -L
 ```
 
