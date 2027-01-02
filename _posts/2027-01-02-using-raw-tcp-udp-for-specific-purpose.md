@@ -304,6 +304,7 @@ if (candidate != proxy_)
 ```
 
 `WORLD_STATE` 메시지의 페이로드 도입부  
+
 | Field | Size | Description |
 | :-: | :-: | :-- |
 | Epoch | 8Bytes | 대리자 세대 번호 |
@@ -312,6 +313,7 @@ if (candidate != proxy_)
 | ... | ... | ... |
 
 `PROXY_READY` 메시지의 페이로드  
+
 | 세대 번호 | 수락 여부 |
 | :-: | :-: |
 | 8바이트 | 1바이트 (`01` 수락, `00` 거절) |
