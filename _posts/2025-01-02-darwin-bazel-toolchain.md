@@ -3,7 +3,7 @@ layout: post
 title: Bazel로 C/C++ 빌드 시 ccache, libtool로부터 오류가 발생될 때 해결 (invalid option -- U, you must specify a MODE)
 date: '2025-01-02'
 categories: [trouble-shooting]
-tags: [trouble-shooting, bazel, c-cpp]
+tags: [trouble-shooting, bazel, c, c++]
 ---
 
 ## 배경

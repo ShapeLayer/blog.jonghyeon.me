@@ -2,7 +2,8 @@
 layout: post
 title: '목적에 따라 자체 RAW TCP/UDP 데이터를 정의하고 사용하기'
 date: '2027-01-02'
-category: [network]
+category: [report]
+tags: [network, c, c++]
 ---
 
 ## Introduction
